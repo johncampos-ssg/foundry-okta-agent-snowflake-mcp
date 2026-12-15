@@ -1,0 +1,7 @@
+httpx>=0.27
+cryptography>=42
+mcp>=1.20,<2
+azure-identity>=1.17
+azure-keyvault-keys>=4.9
+azure-ai-projects>=2.0
+openai>=1.50

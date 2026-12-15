@@ -1,0 +1,42 @@
+# Copy to settings.local and fill in. settings.local is in .gitignore.
+# This file holds IDs and URLs only. There are no secrets in it: the private
+# keys stay in Azure Key Vault, and Okta has only the public halves.
+# Load it into your shell with:   set -a; . ./settings.local; set +a
+# Use plain KEY=value lines. Do not put comments at the end of a line.
+
+# ---- Okta org and admin access (setup scripts only, not the runner) ----
+OKTA_ORG_URL=https://your-org.okta.com
+# OKTA_API_TOKEN: set it in your shell for setup only. Do not save it in a file.
+# Do not give it to the runner.
+
+# ---- The agent ----
+AGENT_NAME=sample-data-agent
+AGENT_PLATFORM=MICROSOFT_FOUNDRY
+# An identifier for the agent. Okta never calls it.
+OKTA_AGENT_RESOURCE_URL=https://agents.example.com/sample-data-agent
+
+# ---- The Snowflake custom authorization server in Okta ----
+OKTA_SNOWFLAKE_AS_ID=aus_your_snowflake_auth_server_id
+# Short tokens keep the kill-switch gap small.
+SNOWFLAKE_TOKEN_MINUTES=5
+
+# ---- Keys in Azure Key Vault (recommended) ----
+KEY_VAULT_URL=https://your-vault.vault.azure.net
+RUNNER_KEY_NAME=sample-data-agent-runner-key
+AGENT_KEY_NAME=sample-data-agent-agent-key
+# Local development only, instead of Key Vault:
+# RUNNER_PEM_PATH=./local-keys/runner.pem
+# AGENT_PEM_PATH=./local-keys/agent.pem
+
+# ---- Printed by okta/setup_agent.py ----
+OKTA_AGENT_ID=
+OKTA_AGENT_AS_ISSUER=
+OKTA_RUNNER_CLIENT_ID=
+OKTA_SNOWFLAKE_AS_ISSUER=
+
+# ---- MCP server and Foundry ----
+SNOWFLAKE_MCP_URL=https://your-account.snowflakecomputing.com/api/v2/databases/DB/schemas/SCHEMA/mcp-servers/NAME
+# Optional, comma separated, no spaces. Empty means all tools.
+MCP_ALLOWED_TOOLS=
+FOUNDRY_PROJECT_ENDPOINT=https://your-foundry.services.ai.azure.com/api/projects/your-project
+FOUNDRY_MODEL=gpt-4.1

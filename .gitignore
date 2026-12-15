@@ -1,0 +1,15 @@
+.env
+*.env
+!.env.example
+!*.env.example
+deploy.env
+local-keys/
+*.pem
+*.jwk
+*.key
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+settings.local
