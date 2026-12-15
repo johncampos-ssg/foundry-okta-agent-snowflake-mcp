@@ -20,6 +20,15 @@ OKTA_SNOWFLAKE_AS_ID=aus_your_snowflake_auth_server_id
 # Short tokens keep the kill-switch gap small.
 SNOWFLAKE_TOKEN_MINUTES=5
 
+# ---- Optional. Leave these out to use the defaults ----
+# The agent's external ID in Okta. Default: AGENT_NAME.
+# AGENT_EXTERNAL_ID=
+# The name of the policy that setup_agent.py adds to the Snowflake auth server.
+# Default: AI agents (machine access)
+# OKTA_SNOWFLAKE_POLICY_NAME=
+# A resource indicator for the agent's resource connection. Default: none.
+# OKTA_SNOWFLAKE_RESOURCE_INDICATOR=
+
 # ---- Keys in Azure Key Vault (recommended) ----
 KEY_VAULT_URL=https://your-vault.vault.azure.net
 RUNNER_KEY_NAME=sample-data-agent-runner-key
