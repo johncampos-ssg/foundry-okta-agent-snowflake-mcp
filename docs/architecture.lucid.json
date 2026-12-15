@@ -1,1 +1,845 @@
-{"version": 1, "pages": [{"id": "page1", "title": "Architecture", "shapes": [{"id": "az", "type": "roundedRectangleContainer", "boundingBox": {"x": 20, "y": 40, "w": 380, "h": 680}, "assistedLayout": false, "containerTitle": {"text": "Microsoft Azure"}, "style": {"fill": {"type": "color", "color": "#ECE8E4"}, "stroke": {"color": "#E0DAD2", "width": 1, "style": "solid"}}}, {"id": "ok", "type": "roundedRectangleContainer", "boundingBox": {"x": 550, "y": 40, "w": 620, "h": 680}, "assistedLayout": false, "containerTitle": {"text": "Okta for AI Agents"}, "style": {"fill": {"type": "color", "color": "#ECE8E4"}, "stroke": {"color": "#E0DAD2", "width": 1, "style": "solid"}}}, {"id": "sf", "type": "roundedRectangleContainer", "boundingBox": {"x": 1240, "y": 40, "w": 380, "h": 680}, "assistedLayout": false, "containerTitle": {"text": "Snowflake"}, "style": {"fill": {"type": "color", "color": "#ECE8E4"}, "stroke": {"color": "#E0DAD2", "width": 1, "style": "solid"}}}, {"id": "job", "type": "rectangle", "boundingBox": {"x": 60, "y": 130, "w": 300, "h": 110}, "text": "<p style=\"font-size:11pt;text-align:center;color:#FFFFFF\"><b>Runner job</b><br><span style=\"font-size:9pt\">Container Apps Job</span></p>", "style": {"fill": {"type": "color", "color": "#00033E"}, "stroke": {"color": "#00033E", "width": 2, "style": "solid"}, "textColor": "#FFFFFF"}}, {"id": "kv", "type": "rectangle", "boundingBox": {"x": 60, "y": 310, "w": 300, "h": 110}, "text": "<p style=\"font-size:11pt;text-align:center;color:#00033E\"><b>Key Vault</b><br><span style=\"font-size:9pt\">runner key, agent key<br>sign in place</span></p>", "style": {"fill": {"type": "color", "color": "#FBFBFA"}, "stroke": {"color": "#00033E", "width": 2, "style": "solid"}, "textColor": "#00033E"}}, {"id": "fd", "type": "rectangle", "boundingBox": {"x": 60, "y": 490, "w": 300, "h": 110}, "text": "<p style=\"font-size:11pt;text-align:center;color:#FFFFFF\"><b>Azure AI Foundry</b><br><span style=\"font-size:9pt\">Responses API, MCP tool</span></p>", "style": {"fill": {"type": "color", "color": "#00033E"}, "stroke": {"color": "#00033E", "width": 2, "style": "solid"}, "textColor": "#FFFFFF"}}, {"id": "aas", "type": "rectangle", "boundingBox": {"x": 620, "y": 130, "w": 480, "h": 110}, "text": "<p style=\"font-size:11pt;text-align:center;color:#00033E\"><b>Agent authorization server</b><br><span style=\"font-size:9pt\">machine access: runner service app only</span></p>", "style": {"fill": {"type": "color", "color": "#FBFBFA"}, "stroke": {"color": "#00033E", "width": 2, "style": "solid"}, "textColor": "#00033E"}}, {"id": "agent", "type": "rectangle", "boundingBox": {"x": 620, "y": 310, "w": 480, "h": 110}, "text": "<p style=\"font-size:11pt;text-align:center;color:#FFFFFF\"><b>AI agent (workload principal)</b><br><span style=\"font-size:9pt\">owner, status, key, kill switch</span></p>", "style": {"fill": {"type": "color", "color": "#0131FF"}, "stroke": {"color": "#0131FF", "width": 2, "style": "solid"}, "textColor": "#FFFFFF"}}, {"id": "sas", "type": "rectangle", "boundingBox": {"x": 620, "y": 490, "w": 480, "h": 110}, "text": "<p style=\"font-size:11pt;text-align:center;color:#00033E\"><b>Snowflake authorization server</b><br><span style=\"font-size:9pt\">agent only, 5-minute tokens</span></p>", "style": {"fill": {"type": "color", "color": "#FBFBFA"}, "stroke": {"color": "#00033E", "width": 2, "style": "solid"}, "textColor": "#00033E"}}, {"id": "svc", "type": "rectangle", "boundingBox": {"x": 1280, "y": 310, "w": 300, "h": 110}, "text": "<p style=\"font-size:11pt;text-align:center;color:#00033E\"><b>SERVICE user</b><br><span style=\"font-size:9pt\">DEFAULT_ROLE</span></p>", "style": {"fill": {"type": "color", "color": "#FBFBFA"}, "stroke": {"color": "#00033E", "width": 2, "style": "solid"}, "textColor": "#00033E"}}, {"id": "mcp", "type": "rectangle", "boundingBox": {"x": 1280, "y": 490, "w": 300, "h": 110}, "text": "<p style=\"font-size:11pt;text-align:center;color:#FFFFFF\"><b>Snowflake MCP</b><br><span style=\"font-size:9pt\">External OAuth</span></p>", "style": {"fill": {"type": "color", "color": "#00033E"}, "stroke": {"color": "#00033E", "width": 2, "style": "solid"}, "textColor": "#FFFFFF"}}], "lines": [{"id": "e0", "lineType": "straight", "endpoint1": {"type": "shapeEndpoint", "style": "none", "shapeId": "job", "position": {"x": 0.5, "y": 1}}, "endpoint2": {"type": "shapeEndpoint", "style": "arrow", "shapeId": "kv", "position": {"x": 0.5, "y": 0}}, "stroke": {"color": "#00033E", "width": 2, "style": "dashed"}, "text": [{"text": "<span style=\"font-size:9pt;color:#00033E\"><b>signs</b></span>", "position": 0.5, "side": "middle"}]}, {"id": "e1", "lineType": "straight", "endpoint1": {"type": "shapeEndpoint", "style": "none", "shapeId": "job", "position": {"x": 1, "y": 0.5}}, "endpoint2": {"type": "shapeEndpoint", "style": "arrow", "shapeId": "aas", "position": {"x": 0, "y": 0.5}}, "stroke": {"color": "#0131FF", "width": 2, "style": "solid"}, "text": [{"text": "<span style=\"font-size:9pt;color:#0131FF\"><b>1  runner token</b></span>", "position": 0.5, "side": "top"}]}, {"id": "e2", "lineType": "straight", "endpoint1": {"type": "shapeEndpoint", "style": "none", "shapeId": "aas", "position": {"x": 0.5, "y": 1}}, "endpoint2": {"type": "shapeEndpoint", "style": "arrow", "shapeId": "agent", "position": {"x": 0.5, "y": 0}}, "stroke": {"color": "#0131FF", "width": 2, "style": "solid"}, "text": [{"text": "<span style=\"font-size:9pt;color:#0131FF\"><b>2  ID-JAG, signed by the agent</b></span>", "position": 0.5, "side": "middle"}]}, {"id": "e3", "lineType": "straight", "endpoint1": {"type": "shapeEndpoint", "style": "none", "shapeId": "agent", "position": {"x": 0.5, "y": 1}}, "endpoint2": {"type": "shapeEndpoint", "style": "arrow", "shapeId": "sas", "position": {"x": 0.5, "y": 0}}, "stroke": {"color": "#0131FF", "width": 2, "style": "solid"}, "text": [{"text": "<span style=\"font-size:9pt;color:#0131FF\"><b>3  Snowflake token</b></span>", "position": 0.5, "side": "middle"}]}, {"id": "e4", "lineType": "straight", "endpoint1": {"type": "shapeEndpoint", "style": "none", "shapeId": "sas", "position": {"x": 0, "y": 0.5}}, "endpoint2": {"type": "shapeEndpoint", "style": "arrow", "shapeId": "fd", "position": {"x": 1, "y": 0.5}}, "stroke": {"color": "#0131FF", "width": 2, "style": "solid"}, "text": [{"text": "<span style=\"font-size:9pt;color:#0131FF\"><b>4  token to Foundry</b></span>", "position": 0.5, "side": "top"}]}, {"id": "e5", "lineType": "elbow", "endpoint1": {"type": "shapeEndpoint", "style": "none", "shapeId": "fd", "position": {"x": 0.5, "y": 1}}, "endpoint2": {"type": "shapeEndpoint", "style": "arrow", "shapeId": "mcp", "position": {"x": 0.5, "y": 1}}, "stroke": {"color": "#0131FF", "width": 2, "style": "solid"}, "text": [{"text": "<span style=\"font-size:9pt;color:#0131FF\"><b>5  MCP tool calls</b></span>", "position": 0.5, "side": "top"}]}, {"id": "e6", "lineType": "straight", "endpoint1": {"type": "shapeEndpoint", "style": "none", "shapeId": "mcp", "position": {"x": 0.5, "y": 0}}, "endpoint2": {"type": "shapeEndpoint", "style": "arrow", "shapeId": "svc", "position": {"x": 0.5, "y": 1}}, "stroke": {"color": "#00033E", "width": 2, "style": "dashed"}, "text": [{"text": "<span style=\"font-size:9pt;color:#00033E\"><b>sub = runner service app</b></span>", "position": 0.5, "side": "middle"}]}]}]}
+{
+ "version": 1,
+ "pages": [
+  {
+   "id": "page1",
+   "title": "Architecture",
+   "shapes": [
+    {
+     "id": "title",
+     "type": "text",
+     "boundingBox": {
+      "x": 30,
+      "y": 20,
+      "w": 1650,
+      "h": 70
+     },
+     "text": "<p style=\"font-size:22pt;text-align:center;color:#1A1A1A\"><b>Foundry agent to Snowflake, governed by Okta for AI Agents</b></p>"
+    },
+    {
+     "id": "okc",
+     "type": "roundedRectangleContainer",
+     "boundingBox": {
+      "x": 560,
+      "y": 120,
+      "w": 580,
+      "h": 625
+     },
+     "assistedLayout": false,
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#C8501E",
+       "width": 4,
+       "style": "solid"
+      }
+     }
+    },
+    {
+     "id": "azc",
+     "type": "roundedRectangleContainer",
+     "boundingBox": {
+      "x": 30,
+      "y": 810,
+      "w": 700,
+      "h": 320
+     },
+     "assistedLayout": false,
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#C8501E",
+       "width": 4,
+       "style": "solid"
+      }
+     }
+    },
+    {
+     "id": "sfc",
+     "type": "roundedRectangleContainer",
+     "boundingBox": {
+      "x": 1030,
+      "y": 810,
+      "w": 650,
+      "h": 320
+     },
+     "assistedLayout": false,
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#C8501E",
+       "width": 4,
+       "style": "solid"
+      }
+     }
+    },
+    {
+     "id": "oklogo",
+     "type": "image",
+     "boundingBox": {
+      "x": 750,
+      "y": 140,
+      "w": 200,
+      "h": 66
+     },
+     "image": {
+      "type": "image",
+      "url": "<replace with a hosted logo URL or a data: URL>"
+     },
+     "stroke": {
+      "color": "#00000000",
+      "width": 0,
+      "style": "solid"
+     }
+    },
+    {
+     "id": "aas",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 610,
+      "y": 230,
+      "w": 480,
+      "h": 100
+     },
+     "text": "<p style=\"font-size:13pt;text-align:center;color:#1A1A1A\"><b>Agent authorization server</b><br><span style=\"font-size:11pt\">Machine access: only the runner app</span></p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "agent",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 610,
+      "y": 395,
+      "w": 480,
+      "h": 130
+     },
+     "text": "<p style=\"font-size:13pt;text-align:center;color:#1A1A1A\"><b>AI agent (workload principal)</b><br><span style=\"font-size:11pt\">Owner, status, its own key</span></p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#0131FF",
+       "width": 4,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "sas",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 610,
+      "y": 595,
+      "w": 480,
+      "h": 100
+     },
+     "text": "<p style=\"font-size:13pt;text-align:center;color:#1A1A1A\"><b>Snowflake authorization server</b><br><span style=\"font-size:11pt\">Custom AS. Agent only, 5-minute tokens</span></p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "azlogo",
+     "type": "namedShape",
+     "className": "AzureAAzure2024",
+     "boundingBox": {
+      "x": 55,
+      "y": 828,
+      "w": 44,
+      "h": 42
+     },
+     "text": " "
+    },
+    {
+     "id": "azt",
+     "type": "text",
+     "boundingBox": {
+      "x": 108,
+      "y": 822,
+      "w": 150,
+      "h": 54
+     },
+     "text": "<p style=\"font-size:16pt;text-align:left;color:#C8501E\"><b>Azure</b></p>"
+    },
+    {
+     "id": "kv",
+     "type": "namedShape",
+     "className": "KeyVaultsAzure2024",
+     "boundingBox": {
+      "x": 90,
+      "y": 895,
+      "w": 100,
+      "h": 100
+     },
+     "text": " "
+    },
+    {
+     "id": "kvl",
+     "type": "text",
+     "boundingBox": {
+      "x": 30,
+      "y": 1005,
+      "w": 220,
+      "h": 80
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>Key Vault</b><br><span style=\"font-size:10pt\">two keys, signs in place</span></p>"
+    },
+    {
+     "id": "job",
+     "type": "namedShape",
+     "className": "WorkerContainerAppAzure2024",
+     "boundingBox": {
+      "x": 320,
+      "y": 895,
+      "w": 102,
+      "h": 100
+     },
+     "text": " "
+    },
+    {
+     "id": "jobl",
+     "type": "text",
+     "boundingBox": {
+      "x": 261,
+      "y": 1005,
+      "w": 220,
+      "h": 80
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>Runner job</b><br><span style=\"font-size:10pt\">Container Apps Job</span></p>"
+    },
+    {
+     "id": "fd",
+     "type": "namedShape",
+     "className": "AIStudioAzure2024",
+     "boundingBox": {
+      "x": 560,
+      "y": 895,
+      "w": 93,
+      "h": 100
+     },
+     "text": " "
+    },
+    {
+     "id": "fdl",
+     "type": "text",
+     "boundingBox": {
+      "x": 497,
+      "y": 1005,
+      "w": 220,
+      "h": 80
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>Azure AI Foundry</b><br><span style=\"font-size:10pt\">Responses API</span></p>"
+    },
+    {
+     "id": "sflogo",
+     "type": "image",
+     "boundingBox": {
+      "x": 1060,
+      "y": 830,
+      "w": 200,
+      "h": 48
+     },
+     "image": {
+      "type": "image",
+      "url": "<replace with a hosted logo URL or a data: URL>"
+     },
+     "stroke": {
+      "color": "#00000000",
+      "width": 0,
+      "style": "solid"
+     }
+    },
+    {
+     "id": "mcp",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1060,
+      "y": 895,
+      "w": 300,
+      "h": 110
+     },
+     "text": "<p style=\"font-size:13pt;text-align:center;color:#1A1A1A\"><b>MCP server</b><br><span style=\"font-size:11pt\">External OAuth</span></p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "svc",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1440,
+      "y": 895,
+      "w": 210,
+      "h": 110
+     },
+     "text": "<p style=\"font-size:13pt;text-align:center;color:#1A1A1A\"><b>SERVICE user</b><br><span style=\"font-size:11pt\">default role</span></p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "c5",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1060,
+      "y": 1020,
+      "w": 590,
+      "h": 95
+     },
+     "text": "<p style=\"font-size:12pt;text-align:left;color:#1E8E3E\"><b>5. Snowflake checks the token</b></p><p style=\"font-size:11pt;text-align:left;color:#1A1A1A\">It checks the signature, maps sub to the SERVICE user and uses that user's role.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 1,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "c1",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 30,
+      "y": 420,
+      "w": 310,
+      "h": 220
+     },
+     "text": "<p style=\"font-size:12pt;text-align:left;color:#5B4BFF\"><b>1. Runner gets a token</b></p><p style=\"font-size:11pt;text-align:left;color:#1A1A1A\">The runner service app signs with its Key Vault key. It calls the agent's authorization server.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 1,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "c2",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1180,
+      "y": 215,
+      "w": 500,
+      "h": 150
+     },
+     "text": "<p style=\"font-size:12pt;text-align:left;color:#C2189B\"><b>2. Agent gets an ID-JAG</b></p><p style=\"font-size:11pt;text-align:left;color:#1A1A1A\">The agent signs with its own key. Okta checks that the agent is active and that a delegation link allows the call.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 1,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "kill",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1180,
+      "y": 395,
+      "w": 500,
+      "h": 130
+     },
+     "text": "<p style=\"font-size:12pt;text-align:left;color:#D11A1A\"><b>Kill switch</b></p><p style=\"font-size:11pt;text-align:left;color:#1A1A1A\">Deactivate the agent in Okta. The next token request fails within seconds.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 1,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "c3",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1180,
+      "y": 555,
+      "w": 500,
+      "h": 150
+     },
+     "text": "<p style=\"font-size:12pt;text-align:left;color:#D11A1A\"><b>3. Agent gets the Snowflake token</b></p><p style=\"font-size:11pt;text-align:left;color:#1A1A1A\">The agent signs again. The token lasts 5 minutes. sub = runner app, act = the agent.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 1,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "c4",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 745,
+      "y": 1000,
+      "w": 270,
+      "h": 205
+     },
+     "text": "<p style=\"font-size:12pt;text-align:left;color:#B8860B\"><b>4. MCP call</b></p><p style=\"font-size:11pt;text-align:left;color:#1A1A1A\">The runner puts the token in the MCP tool. allowed_tools keeps the model on task.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 1,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "n1",
+     "type": "circle",
+     "boundingBox": {
+      "x": 440,
+      "y": 560,
+      "w": 46,
+      "h": 46
+     },
+     "text": "<p style=\"font-size:15pt;text-align:center;color:#FFFFFF\"><b>1</b></p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#5B4BFF"
+      },
+      "stroke": {
+       "color": "#5B4BFF",
+       "width": 1,
+       "style": "solid"
+      },
+      "textColor": "#FFFFFF"
+     }
+    },
+    {
+     "id": "n2",
+     "type": "circle",
+     "boundingBox": {
+      "x": 790,
+      "y": 339,
+      "w": 46,
+      "h": 46
+     },
+     "text": "<p style=\"font-size:15pt;text-align:center;color:#FFFFFF\"><b>2</b></p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#C2189B"
+      },
+      "stroke": {
+       "color": "#C2189B",
+       "width": 1,
+       "style": "solid"
+      },
+      "textColor": "#FFFFFF"
+     }
+    },
+    {
+     "id": "n3",
+     "type": "circle",
+     "boundingBox": {
+      "x": 790,
+      "y": 537,
+      "w": 46,
+      "h": 46
+     },
+     "text": "<p style=\"font-size:15pt;text-align:center;color:#FFFFFF\"><b>3</b></p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#D11A1A"
+      },
+      "stroke": {
+       "color": "#D11A1A",
+       "width": 1,
+       "style": "solid"
+      },
+      "textColor": "#FFFFFF"
+     }
+    },
+    {
+     "id": "n4",
+     "type": "circle",
+     "boundingBox": {
+      "x": 858,
+      "y": 875,
+      "w": 46,
+      "h": 46
+     },
+     "text": "<p style=\"font-size:15pt;text-align:center;color:#1A1A1A\"><b>4</b></p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#F2C200"
+      },
+      "stroke": {
+       "color": "#F2C200",
+       "width": 1,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "n5",
+     "type": "circle",
+     "boundingBox": {
+      "x": 1377,
+      "y": 880,
+      "w": 46,
+      "h": 46
+     },
+     "text": "<p style=\"font-size:15pt;text-align:center;color:#FFFFFF\"><b>5</b></p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#1E8E3E"
+      },
+      "stroke": {
+       "color": "#1E8E3E",
+       "width": 1,
+       "style": "solid"
+      },
+      "textColor": "#FFFFFF"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "id": "l1",
+     "lineType": "elbow",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "job",
+      "position": {
+       "x": 0.5,
+       "y": 0
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "aas",
+      "position": {
+       "x": 0,
+       "y": 0.5
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "solid"
+     }
+    },
+    {
+     "id": "l2",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "aas",
+      "position": {
+       "x": 0.5,
+       "y": 1
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "agent",
+      "position": {
+       "x": 0.5,
+       "y": 0
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "solid"
+     }
+    },
+    {
+     "id": "l3",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "agent",
+      "position": {
+       "x": 0.5,
+       "y": 1
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "sas",
+      "position": {
+       "x": 0.5,
+       "y": 0
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "solid"
+     }
+    },
+    {
+     "id": "lk",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "kill",
+      "position": {
+       "x": 0,
+       "y": 0.5
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "agent",
+      "position": {
+       "x": 1,
+       "y": 0.5
+      }
+     },
+     "stroke": {
+      "color": "#D11A1A",
+      "width": 4,
+      "style": "dashed"
+     }
+    },
+    {
+     "id": "ls",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "job",
+      "position": {
+       "x": 0,
+       "y": 0.5
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "kv",
+      "position": {
+       "x": 1,
+       "y": 0.5
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "dashed"
+     },
+     "text": [
+      {
+       "text": "<span style=\"font-size:11pt;color:#1A1A1A\"><b>signs</b></span>",
+       "position": 0.5,
+       "side": "top"
+      }
+     ]
+    },
+    {
+     "id": "lt",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "job",
+      "position": {
+       "x": 1,
+       "y": 0.5
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "fd",
+      "position": {
+       "x": 0,
+       "y": 0.5
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "solid"
+     },
+     "text": [
+      {
+       "text": "<span style=\"font-size:11pt;color:#1A1A1A\"><b>token</b></span>",
+       "position": 0.5,
+       "side": "top"
+      }
+     ]
+    },
+    {
+     "id": "l4",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "fd",
+      "position": {
+       "x": 1,
+       "y": 0.45
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "mcp",
+      "position": {
+       "x": 0,
+       "y": 0.45
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "solid"
+     }
+    },
+    {
+     "id": "lr",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "mcp",
+      "position": {
+       "x": 0,
+       "y": 0.8
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "fd",
+      "position": {
+       "x": 1,
+       "y": 0.8
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "dashed"
+     }
+    },
+    {
+     "id": "l5",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "mcp",
+      "position": {
+       "x": 1,
+       "y": 0.5
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "svc",
+      "position": {
+       "x": 0,
+       "y": 0.5
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "solid"
+     }
+    }
+   ]
+  }
+ ]
+}
