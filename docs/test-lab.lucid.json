@@ -1,0 +1,804 @@
+{
+ "version": 1,
+ "pages": [
+  {
+   "id": "page1",
+   "title": "Lab setup",
+   "shapes": [
+    {
+     "id": "title",
+     "type": "text",
+     "boundingBox": {
+      "x": 30,
+      "y": 20,
+      "w": 1700,
+      "h": 70
+     },
+     "text": "<p style=\"font-size:22pt;text-align:center;color:#1A1A1A\"><b>How we tested it: the lab setup</b></p>"
+    },
+    {
+     "id": "lap",
+     "type": "roundedRectangleContainer",
+     "boundingBox": {
+      "x": 30,
+      "y": 130,
+      "w": 300,
+      "h": 410
+     },
+     "assistedLayout": false,
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#5C5C5C",
+       "width": 4,
+       "style": "solid"
+      }
+     }
+    },
+    {
+     "id": "okc",
+     "type": "roundedRectangleContainer",
+     "boundingBox": {
+      "x": 420,
+      "y": 130,
+      "w": 1310,
+      "h": 410
+     },
+     "assistedLayout": false,
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#C8501E",
+       "width": 4,
+       "style": "solid"
+      }
+     }
+    },
+    {
+     "id": "azc",
+     "type": "roundedRectangleContainer",
+     "boundingBox": {
+      "x": 30,
+      "y": 590,
+      "w": 980,
+      "h": 380
+     },
+     "assistedLayout": false,
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#C8501E",
+       "width": 4,
+       "style": "solid"
+      }
+     }
+    },
+    {
+     "id": "sfc",
+     "type": "roundedRectangleContainer",
+     "boundingBox": {
+      "x": 1080,
+      "y": 590,
+      "w": 650,
+      "h": 380
+     },
+     "assistedLayout": false,
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#5C5C5C",
+       "width": 4,
+       "style": "dashed"
+      }
+     }
+    },
+    {
+     "id": "lapt",
+     "type": "text",
+     "boundingBox": {
+      "x": 50,
+      "y": 145,
+      "w": 260,
+      "h": 50
+     },
+     "text": "<p style=\"font-size:15pt;text-align:left;color:#5C5C5C\"><b>Admin laptop</b></p>"
+    },
+    {
+     "id": "setup",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 50,
+      "y": 220,
+      "w": 260,
+      "h": 140
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>setup_agent.py</b></p><p style=\"font-size:10pt;text-align:center;color:#1A1A1A\">Reads the 2 public keys from Key Vault. Creates the Okta objects.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "neg",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 50,
+      "y": 380,
+      "w": 260,
+      "h": 140
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>negative_tests.py</b></p><p style=\"font-size:10pt;text-align:center;color:#1A1A1A\">Gets real tokens and tries to break the rules.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "oklogo",
+     "type": "image",
+     "boundingBox": {
+      "x": 900,
+      "y": 145,
+      "w": 200,
+      "h": 66
+     },
+     "image": {
+      "type": "image",
+      "url": "<replace with a hosted logo URL or a data: URL>"
+     },
+     "stroke": {
+      "color": "#00000000",
+      "width": 0,
+      "style": "solid"
+     }
+    },
+    {
+     "id": "okt",
+     "type": "text",
+     "boundingBox": {
+      "x": 1110,
+      "y": 160,
+      "w": 300,
+      "h": 40
+     },
+     "text": "<p style=\"font-size:12pt;text-align:left;color:#5C5C5C\">preview org (test)</p>"
+    },
+    {
+     "id": "app",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 450,
+      "y": 240,
+      "w": 380,
+      "h": 110
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>Runner service app</b></p><p style=\"font-size:10pt;text-align:center;color:#1A1A1A\">API Services app. Private key JWT sign-in.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "aas",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 870,
+      "y": 240,
+      "w": 380,
+      "h": 110
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>Agent authorization server</b></p><p style=\"font-size:10pt;text-align:center;color:#1A1A1A\">Policy: runner app only. Client credentials. 5 min.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "ma",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1290,
+      "y": 240,
+      "w": 380,
+      "h": 110
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>Machine access</b></p><p style=\"font-size:10pt;text-align:center;color:#1A1A1A\">Caller: the runner app (delegation link).</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "agent",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 450,
+      "y": 400,
+      "w": 380,
+      "h": 110
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>AI agent: test-data-agent</b></p><p style=\"font-size:10pt;text-align:center;color:#1A1A1A\">Workload principal. Platform: Microsoft Foundry.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#0131FF",
+       "width": 4,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "conn",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 870,
+      "y": 400,
+      "w": 380,
+      "h": 110
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>Resource connection</b></p><p style=\"font-size:10pt;text-align:center;color:#1A1A1A\">Agent to Snowflake server. Scope session:role-any.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "sas",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1290,
+      "y": 400,
+      "w": 380,
+      "h": 110
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>Snowflake auth server</b></p><p style=\"font-size:10pt;text-align:center;color:#1A1A1A\">Custom AS. Agent only. JWT bearer only. 5 min.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "azlogo",
+     "type": "namedShape",
+     "className": "AzureAAzure2024",
+     "boundingBox": {
+      "x": 55,
+      "y": 608,
+      "w": 44,
+      "h": 42
+     },
+     "text": " "
+    },
+    {
+     "id": "azt",
+     "type": "text",
+     "boundingBox": {
+      "x": 108,
+      "y": 602,
+      "w": 400,
+      "h": 54
+     },
+     "text": "<p style=\"font-size:16pt;text-align:left;color:#C8501E\"><b>Azure</b> <span style=\"font-size:12pt;color:#5C5C5C\">subscription (test)</span></p>"
+    },
+    {
+     "id": "acr",
+     "type": "namedShape",
+     "className": "ContainerRegistriesAzure2024",
+     "boundingBox": {
+      "x": 80,
+      "y": 681,
+      "w": 100,
+      "h": 90
+     },
+     "text": " "
+    },
+    {
+     "id": "acrl",
+     "type": "text",
+     "boundingBox": {
+      "x": 30,
+      "y": 780,
+      "w": 200,
+      "h": 80
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>Registry</b><br><span style=\"font-size:10pt\">runner image</span></p>"
+    },
+    {
+     "id": "kv",
+     "type": "namedShape",
+     "className": "KeyVaultsAzure2024",
+     "boundingBox": {
+      "x": 310,
+      "y": 675,
+      "w": 100,
+      "h": 100
+     },
+     "text": " "
+    },
+    {
+     "id": "kvl",
+     "type": "text",
+     "boundingBox": {
+      "x": 245,
+      "y": 780,
+      "w": 230,
+      "h": 80
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>Key Vault</b><br><span style=\"font-size:10pt\">2 keys, cannot be exported</span></p>"
+    },
+    {
+     "id": "job",
+     "type": "namedShape",
+     "className": "WorkerContainerAppAzure2024",
+     "boundingBox": {
+      "x": 589,
+      "y": 675,
+      "w": 102,
+      "h": 100
+     },
+     "text": " "
+    },
+    {
+     "id": "jobl",
+     "type": "text",
+     "boundingBox": {
+      "x": 525,
+      "y": 780,
+      "w": 230,
+      "h": 80
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>Runner job</b><br><span style=\"font-size:10pt\">managed identity</span></p>"
+    },
+    {
+     "id": "fd",
+     "type": "namedShape",
+     "className": "AIStudioAzure2024",
+     "boundingBox": {
+      "x": 843,
+      "y": 675,
+      "w": 93,
+      "h": 100
+     },
+     "text": " "
+    },
+    {
+     "id": "fdl",
+     "type": "text",
+     "boundingBox": {
+      "x": 775,
+      "y": 780,
+      "w": 230,
+      "h": 80
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>AI Foundry</b><br><span style=\"font-size:10pt\">gpt-4.1, Responses API</span></p>"
+    },
+    {
+     "id": "roles",
+     "type": "text",
+     "boundingBox": {
+      "x": 50,
+      "y": 890,
+      "w": 940,
+      "h": 60
+     },
+     "text": "<p style=\"font-size:10pt;text-align:center;color:#5C5C5C\">Job identity roles: Key Vault Crypto User on the 2 keys, Foundry User on the project, AcrPull on the registry.</p>"
+    },
+    {
+     "id": "sft",
+     "type": "text",
+     "boundingBox": {
+      "x": 1110,
+      "y": 615,
+      "w": 420,
+      "h": 50
+     },
+     "text": "<p style=\"font-size:15pt;text-align:left;color:#5C5C5C\"><b>In place of Snowflake</b></p>"
+    },
+    {
+     "id": "mcp",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1110,
+      "y": 680,
+      "w": 590,
+      "h": 100
+     },
+     "text": "<p style=\"font-size:12pt;text-align:center;color:#1A1A1A\"><b>Stand-in MCP server</b></p><p style=\"font-size:10pt;text-align:center;color:#1A1A1A\">Azure Container App. Tools: whoami, list_tables, run_query.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "chk",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1110,
+      "y": 800,
+      "w": 590,
+      "h": 155
+     },
+     "text": "<p style=\"font-size:12pt;text-align:left;color:#5C5C5C\"><b>Checks tokens the way Snowflake does</b></p><p style=\"font-size:11pt;text-align:left;color:#1A1A1A\">Checks signature, issuer and audience against the Snowflake auth server keys. Maps sub to SVC_TEST_DATA_AGENT, role ANALYST.</p>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#1A1A1A",
+       "width": 1,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "r1",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 30,
+      "y": 1010,
+      "w": 830,
+      "h": 420
+     },
+     "text": "<p style=\"font-size:13pt;text-align:left;color:#1E8E3E\"><b>From the laptop: negative_tests.py, 10 of 10 passed</b></p><ul style=\"font-size:11pt;text-align:left;color:#1A1A1A\"><li>Token: sub = runner app, act = agent, lifetime 5 minutes. MCP call worked.</li><li>Runner app asked for a Snowflake token without the agent: refused.</li><li>MCP server got the runner's own token: refused.</li><li>Agent deactivated: next token request refused within 3 seconds.</li><li>A token issued before that kept working until it expired.</li><li>Agent reactivated: tokens worked again.</li><li>Okta refused to remove the agent's last active key.</li><li>Also: setup ran twice with no changes. Key rotation and retire, onboard, retire all worked.</li></ul>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#F4FAF5"
+      },
+      "stroke": {
+       "color": "#1E8E3E",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    },
+    {
+     "id": "r2",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 900,
+      "y": 1010,
+      "w": 830,
+      "h": 420
+     },
+     "text": "<p style=\"font-size:13pt;text-align:left;color:#1E8E3E\"><b>In Azure: Foundry job runs, all as expected</b></p><ul style=\"font-size:11pt;text-align:left;color:#1A1A1A\"><li>Foundry called whoami and list_tables with the agent's token.</li><li>Answer: Snowflake user SVC_TEST_DATA_AGENT, role ANALYST.</li><li>run_query was not in allowed_tools. Foundry did not call it.</li><li>Agent deactivated before a run: the job failed at the agent step (invalid_client).</li></ul>",
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#F4FAF5"
+      },
+      "stroke": {
+       "color": "#1E8E3E",
+       "width": 2,
+       "style": "solid"
+      },
+      "textColor": "#1A1A1A"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "id": "lsetup",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "setup",
+      "position": {
+       "x": 1,
+       "y": 0.5
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "app",
+      "position": {
+       "x": 0,
+       "y": 0.4
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "dashed"
+     },
+     "text": [
+      {
+       "text": "<span style=\"font-size:11pt;color:#1A1A1A\"><b>creates</b></span>",
+       "position": 0.5,
+       "side": "top"
+      }
+     ]
+    },
+    {
+     "id": "lneg",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "neg",
+      "position": {
+       "x": 1,
+       "y": 0.5
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "agent",
+      "position": {
+       "x": 0,
+       "y": 0.5
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "dashed"
+     },
+     "text": [
+      {
+       "text": "<span style=\"font-size:11pt;color:#1A1A1A\"><b>tests</b></span>",
+       "position": 0.5,
+       "side": "top"
+      }
+     ]
+    },
+    {
+     "id": "ljob",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "job",
+      "position": {
+       "x": 0.5,
+       "y": 0
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "agent",
+      "position": {
+       "x": 0.5,
+       "y": 1
+      }
+     },
+     "stroke": {
+      "color": "#0131FF",
+      "width": 4,
+      "style": "solid"
+     },
+     "text": [
+      {
+       "text": "<span style=\"font-size:11pt;color:#1A1A1A\"><b>3 token requests</b></span>",
+       "position": 0.5,
+       "side": "top"
+      }
+     ]
+    },
+    {
+     "id": "ls",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "job",
+      "position": {
+       "x": 0,
+       "y": 0.5
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "kv",
+      "position": {
+       "x": 1,
+       "y": 0.5
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "dashed"
+     },
+     "text": [
+      {
+       "text": "<span style=\"font-size:11pt;color:#1A1A1A\"><b>signs</b></span>",
+       "position": 0.5,
+       "side": "top"
+      }
+     ]
+    },
+    {
+     "id": "lt",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "job",
+      "position": {
+       "x": 1,
+       "y": 0.5
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "fd",
+      "position": {
+       "x": 0,
+       "y": 0.5
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "solid"
+     },
+     "text": [
+      {
+       "text": "<span style=\"font-size:11pt;color:#1A1A1A\"><b>token</b></span>",
+       "position": 0.5,
+       "side": "top"
+      }
+     ]
+    },
+    {
+     "id": "l4",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "fd",
+      "position": {
+       "x": 1,
+       "y": 0.5
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "mcp",
+      "position": {
+       "x": 0,
+       "y": 0.5
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "solid"
+     },
+     "text": [
+      {
+       "text": "<span style=\"font-size:11pt;color:#1A1A1A\"><b>MCP calls</b></span>",
+       "position": 0.5,
+       "side": "top"
+      }
+     ]
+    },
+    {
+     "id": "ljw",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "shapeEndpoint",
+      "style": "none",
+      "shapeId": "sas",
+      "position": {
+       "x": 0.5,
+       "y": 1
+      }
+     },
+     "endpoint2": {
+      "type": "shapeEndpoint",
+      "style": "arrow",
+      "shapeId": "mcp",
+      "position": {
+       "x": 0.6271,
+       "y": 0
+      }
+     },
+     "stroke": {
+      "color": "#3A3F45",
+      "width": 4,
+      "style": "dashed"
+     },
+     "text": [
+      {
+       "text": "<span style=\"font-size:11pt;color:#1A1A1A\"><b>signing keys</b></span>",
+       "position": 0.5,
+       "side": "top"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

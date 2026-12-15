@@ -216,7 +216,11 @@ SERVICE user and role.
 ## How this sample was tested
 
 Tested end to end in an Okta preview org and an Azure subscription, with the
-stand-in MCP server in place of Snowflake:
+stand-in MCP server in place of Snowflake.
+
+![Test lab](docs/test-lab.png)
+
+What we checked:
 
 - `setup_agent.py` ran twice. The second run changed nothing.
 - `mcp_check.py` with Key Vault signing: token `sub` = runner service app client ID,
