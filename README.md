@@ -8,7 +8,7 @@ that agent.
 The sample uses only public, documented Okta APIs. It contains no keys and no
 secrets.
 
-![Architecture](docs/architecture.png)
+![One agent run, step by step](docs/architecture.png)
 
 ## How a run works
 
@@ -74,6 +74,8 @@ settings.example         Every setting, with comments. Copy to settings.local.
 - Python 3.11 or later, and the Azure CLI.
 
 ## Setup
+
+![What you set up, and where](docs/setup.png)
 
 ### 1. Settings
 
@@ -216,9 +218,8 @@ SERVICE user and role.
 ## How this sample was tested
 
 Tested end to end in an Okta preview org and an Azure subscription, with the
-stand-in MCP server in place of Snowflake.
-
-![Test lab](docs/test-lab.png)
+stand-in MCP server in place of Snowflake. The setup is the one in
+[docs/setup.png](docs/setup.png).
 
 What we checked:
 

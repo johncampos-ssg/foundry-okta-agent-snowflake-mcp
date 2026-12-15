@@ -1,0 +1,607 @@
+{
+ "version": 1,
+ "pages": [
+  {
+   "id": "page1",
+   "title": "Setup",
+   "shapes": [
+    {
+     "id": "title",
+     "type": "text",
+     "boundingBox": {
+      "x": 40,
+      "y": 24,
+      "w": 1780,
+      "h": 46
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:20pt;text-align:left;color:#1F2328;\">What you set up, and where</p>"
+    },
+    {
+     "id": "sub",
+     "type": "text",
+     "boundingBox": {
+      "x": 40,
+      "y": 82,
+      "w": 1780,
+      "h": 32
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:11pt;text-align:left;color:#6B7280;\">Lines show the values that link the three systems.</p>"
+    },
+    {
+     "id": "g_az",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 40,
+      "y": 140,
+      "w": 460,
+      "h": 540
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#F6F4F1"
+      },
+      "stroke": {
+       "color": "#F6F4F1",
+       "width": 0,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": " "
+    },
+    {
+     "id": "g_ok",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 700,
+      "y": 140,
+      "w": 460,
+      "h": 540
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#EEF2FF"
+      },
+      "stroke": {
+       "color": "#EEF2FF",
+       "width": 0,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": " "
+    },
+    {
+     "id": "g_sf",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1360,
+      "y": 140,
+      "w": 460,
+      "h": 540
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#F6F4F1"
+      },
+      "stroke": {
+       "color": "#F6F4F1",
+       "width": 0,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": " "
+    },
+    {
+     "id": "azlogo",
+     "type": "namedShape",
+     "className": "AzureAAzure2024",
+     "boundingBox": {
+      "x": 70,
+      "y": 165,
+      "w": 36,
+      "h": 34
+     },
+     "text": " "
+    },
+    {
+     "id": "azt",
+     "type": "text",
+     "boundingBox": {
+      "x": 116,
+      "y": 162,
+      "w": 300,
+      "h": 40
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:15pt;text-align:left;color:#1F2328;\">Azure</p>"
+    },
+    {
+     "id": "oklogo",
+     "type": "image",
+     "boundingBox": {
+      "x": 730,
+      "y": 158,
+      "w": 135,
+      "h": 45
+     },
+     "image": {
+      "type": "image",
+      "url": "REPLACE_WITH_LOGO_IMAGE_URL"
+     },
+     "stroke": {
+      "color": "#00000000",
+      "width": 0,
+      "style": "solid"
+     }
+    },
+    {
+     "id": "sflogo",
+     "type": "image",
+     "boundingBox": {
+      "x": 1390,
+      "y": 160,
+      "w": 174,
+      "h": 42
+     },
+     "image": {
+      "type": "image",
+      "url": "REPLACE_WITH_LOGO_IMAGE_URL"
+     },
+     "stroke": {
+      "color": "#00000000",
+      "width": 0,
+      "style": "solid"
+     }
+    },
+    {
+     "id": "job",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 70,
+      "y": 230,
+      "w": 400,
+      "h": 70
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#D9D4CE",
+       "width": 1.5,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:13pt;text-align:center;color:#1F2328\">Runner job<br><span style=\"font-size:10pt;color:#6B7280\">Container Apps Job, managed identity</span></p>"
+    },
+    {
+     "id": "kv",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 70,
+      "y": 316,
+      "w": 400,
+      "h": 156
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#D9D4CE",
+       "width": 1.5,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:13pt;text-align:center;color:#1F2328\">Key Vault<br><span style=\"font-size:10pt;color:#6B7280\">Two keys: runner app and agent</span></p>"
+    },
+    {
+     "id": "fd",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 70,
+      "y": 488,
+      "w": 400,
+      "h": 70
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#D9D4CE",
+       "width": 1.5,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:13pt;text-align:center;color:#1F2328\">AI Foundry<br><span style=\"font-size:10pt;color:#6B7280\">A project and a model</span></p>"
+    },
+    {
+     "id": "roles",
+     "type": "text",
+     "boundingBox": {
+      "x": 70,
+      "y": 580,
+      "w": 400,
+      "h": 56
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:10pt;text-align:left;color:#6B7280;\">Job roles: Key Vault Crypto User on the two keys, Foundry User, AcrPull</p>"
+    },
+    {
+     "id": "sas",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 730,
+      "y": 230,
+      "w": 400,
+      "h": 70
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#D9D4CE",
+       "width": 1.5,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:13pt;text-align:center;color:#1F2328\">Snowflake auth server<br><span style=\"font-size:10pt;color:#6B7280\">Agent only, 5-minute tokens</span></p>"
+    },
+    {
+     "id": "app",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 730,
+      "y": 316,
+      "w": 400,
+      "h": 70
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#D9D4CE",
+       "width": 1.5,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:13pt;text-align:center;color:#1F2328\">Runner service app<br><span style=\"font-size:10pt;color:#6B7280\">API Services, private key JWT</span></p>"
+    },
+    {
+     "id": "agent",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 730,
+      "y": 402,
+      "w": 400,
+      "h": 70
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#0131FF",
+       "width": 2.5,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:13pt;text-align:center;color:#1F2328\">AI agent<br><span style=\"font-size:10pt;color:#6B7280\">Owner, platform, its own key</span></p>"
+    },
+    {
+     "id": "ma",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 730,
+      "y": 488,
+      "w": 400,
+      "h": 70
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#D9D4CE",
+       "width": 1.5,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:13pt;text-align:center;color:#1F2328\">Machine access<br><span style=\"font-size:10pt;color:#6B7280\">Caller: the runner service app</span></p>"
+    },
+    {
+     "id": "conn",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 730,
+      "y": 574,
+      "w": 400,
+      "h": 70
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#D9D4CE",
+       "width": 1.5,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:13pt;text-align:center;color:#1F2328\">Resource connection<br><span style=\"font-size:10pt;color:#6B7280\">To Snowflake AS, session:role-any</span></p>"
+    },
+    {
+     "id": "ext",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1390,
+      "y": 230,
+      "w": 400,
+      "h": 70
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#D9D4CE",
+       "width": 1.5,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:13pt;text-align:center;color:#1F2328\">External OAuth<br><span style=\"font-size:10pt;color:#6B7280\">Type OKTA, maps the sub claim</span></p>"
+    },
+    {
+     "id": "svc",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1390,
+      "y": 316,
+      "w": 400,
+      "h": 70
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#D9D4CE",
+       "width": 1.5,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:13pt;text-align:center;color:#1F2328\">SERVICE user<br><span style=\"font-size:10pt;color:#6B7280\">LOGIN_NAME = runner app client ID</span></p>"
+    },
+    {
+     "id": "role",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1390,
+      "y": 402,
+      "w": 400,
+      "h": 70
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#D9D4CE",
+       "width": 1.5,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:13pt;text-align:center;color:#1F2328\">Role and warehouse<br><span style=\"font-size:10pt;color:#6B7280\">Default role, one grant per MCP tool</span></p>"
+    },
+    {
+     "id": "mcp",
+     "type": "rectangle",
+     "boundingBox": {
+      "x": 1390,
+      "y": 488,
+      "w": 400,
+      "h": 70
+     },
+     "style": {
+      "fill": {
+       "type": "color",
+       "color": "#FFFFFF"
+      },
+      "stroke": {
+       "color": "#D9D4CE",
+       "width": 1.5,
+       "style": "solid"
+      },
+      "textColor": "#1F2328"
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:13pt;text-align:center;color:#1F2328\">MCP server<br><span style=\"font-size:10pt;color:#6B7280\">Trusts the Okta auth server</span></p>"
+    },
+    {
+     "id": "anyrole",
+     "type": "text",
+     "boundingBox": {
+      "x": 1390,
+      "y": 580,
+      "w": 400,
+      "h": 56
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:10pt;text-align:left;color:#6B7280;\">EXTERNAL_OAUTH_ANY_ROLE_MODE<br>set to ENABLE</p>"
+    },
+    {
+     "id": "t_keys",
+     "type": "text",
+     "boundingBox": {
+      "x": 480,
+      "y": 317,
+      "w": 240,
+      "h": 28
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:10pt;text-align:center;color:#6B7280;\">public keys</p>"
+    },
+    {
+     "id": "t_trust",
+     "type": "text",
+     "boundingBox": {
+      "x": 1140,
+      "y": 231,
+      "w": 240,
+      "h": 28
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:10pt;text-align:center;color:#6B7280;\">trusts</p>"
+    },
+    {
+     "id": "t_login",
+     "type": "text",
+     "boundingBox": {
+      "x": 1140,
+      "y": 317,
+      "w": 240,
+      "h": 28
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:10pt;text-align:center;color:#6B7280;\">client ID</p>"
+    },
+    {
+     "id": "foot",
+     "type": "text",
+     "boundingBox": {
+      "x": 40,
+      "y": 710,
+      "w": 1780,
+      "h": 32
+     },
+     "text": "<p style=\"font-family:DM Sans;font-size:10pt;text-align:left;color:#6B7280;\">We tested this with a stand-in MCP server in place of Snowflake. It checks tokens the way Snowflake does.</p>"
+    }
+   ],
+   "lines": [
+    {
+     "id": "l_keys1",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "positionEndpoint",
+      "style": "none",
+      "position": {
+       "x": 470,
+       "y": 351
+      }
+     },
+     "endpoint2": {
+      "type": "positionEndpoint",
+      "style": "arrow",
+      "position": {
+       "x": 730,
+       "y": 351
+      }
+     },
+     "stroke": {
+      "color": "#6B7280",
+      "width": 1.5,
+      "style": "solid"
+     }
+    },
+    {
+     "id": "l_keys2",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "positionEndpoint",
+      "style": "none",
+      "position": {
+       "x": 470,
+       "y": 437
+      }
+     },
+     "endpoint2": {
+      "type": "positionEndpoint",
+      "style": "arrow",
+      "position": {
+       "x": 730,
+       "y": 437
+      }
+     },
+     "stroke": {
+      "color": "#6B7280",
+      "width": 1.5,
+      "style": "solid"
+     }
+    },
+    {
+     "id": "l_trust",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "positionEndpoint",
+      "style": "none",
+      "position": {
+       "x": 1390,
+       "y": 265
+      }
+     },
+     "endpoint2": {
+      "type": "positionEndpoint",
+      "style": "arrow",
+      "position": {
+       "x": 1130,
+       "y": 265
+      }
+     },
+     "stroke": {
+      "color": "#6B7280",
+      "width": 1.5,
+      "style": "solid"
+     }
+    },
+    {
+     "id": "l_login",
+     "lineType": "straight",
+     "endpoint1": {
+      "type": "positionEndpoint",
+      "style": "none",
+      "position": {
+       "x": 1130,
+       "y": 351
+      }
+     },
+     "endpoint2": {
+      "type": "positionEndpoint",
+      "style": "arrow",
+      "position": {
+       "x": 1390,
+       "y": 351
+      }
+     },
+     "stroke": {
+      "color": "#6B7280",
+      "width": 1.5,
+      "style": "solid"
+     }
+    }
+   ]
+  }
+ ]
+}
