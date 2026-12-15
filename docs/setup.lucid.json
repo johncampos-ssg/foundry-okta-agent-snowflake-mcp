@@ -6,28 +6,6 @@
    "title": "Setup",
    "shapes": [
     {
-     "id": "title",
-     "type": "text",
-     "boundingBox": {
-      "x": 40,
-      "y": 24,
-      "w": 1780,
-      "h": 46
-     },
-     "text": "<p style=\"font-family:DM Sans;font-size:20pt;text-align:left;color:#1F2328;\">What you set up, and where</p>"
-    },
-    {
-     "id": "sub",
-     "type": "text",
-     "boundingBox": {
-      "x": 40,
-      "y": 82,
-      "w": 1780,
-      "h": 32
-     },
-     "text": "<p style=\"font-family:DM Sans;font-size:11pt;text-align:left;color:#6B7280;\">Lines show the values that link the three systems.</p>"
-    },
-    {
      "id": "g_az",
      "type": "rectangle",
      "boundingBox": {
