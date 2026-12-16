@@ -28,6 +28,10 @@ SNOWFLAKE_TOKEN_MINUTES=5
 # OKTA_SNOWFLAKE_POLICY_NAME=
 # A resource indicator for the agent's resource connection. Default: none.
 # OKTA_SNOWFLAKE_RESOURCE_INDICATOR=
+# Scopes. Change them only if you also change AGENT_SCOPE and SNOWFLAKE_SCOPE
+# in okta/setup_agent.py.
+# OKTA_AGENT_SCOPE=agent.invoke
+# OKTA_SNOWFLAKE_SCOPE=session:role-any
 
 # ---- Keys in Azure Key Vault (recommended) ----
 KEY_VAULT_URL=https://your-vault.vault.azure.net
@@ -49,3 +53,7 @@ SNOWFLAKE_MCP_URL=https://your-account.snowflakecomputing.com/api/v2/databases/D
 MCP_ALLOWED_TOOLS=
 FOUNDRY_PROJECT_ENDPOINT=https://your-foundry.services.ai.azure.com/api/projects/your-project
 FOUNDRY_MODEL=gpt-4.1
+# Optional: the prompt for a run when foundry_run.py gets no argument.
+# FOUNDRY_PROMPT=
+# Optional: the label of the MCP tool in Foundry. Default: snowflake.
+# MCP_SERVER_LABEL=
